@@ -8,7 +8,7 @@ const nextConfig: NextConfig = {
       bodySizeLimit: '10mb'
     }
   },
-  allowedDevOrigins: ['corpuscular-teresia-superchemically.ngrok-free.dev'],
+  allowedDevOrigins: ['backstage-carry-deranged.ngrok-free.dev'],
   images: {
     remotePatterns: [
       {

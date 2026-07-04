@@ -39,6 +39,7 @@ export async function createSubscriptionAction(
             error: true, message: 'User not found'
         }
 
+
         let customerId = user.razorpayCustomerId
 
         if (!customerId) {
@@ -63,6 +64,7 @@ export async function createSubscriptionAction(
                 plan
             }
         })
+
         user.razorpaySubscriptionId = subscription.id
         user.subscriptionPlan = plan
         await user.save()

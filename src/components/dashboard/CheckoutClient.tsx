@@ -8,6 +8,7 @@ import { useState } from "react"
 import toast from "react-hot-toast"
 import { Button, LoadingSwap } from "../ui/Button"
 import { CheckCircle2, ShieldCheck, Zap } from "lucide-react"
+import { log } from "console"
 
 interface Props {
     userName: string
@@ -70,6 +71,7 @@ export default function CheckoutClient({ userName, userEmail }: Props) {
                 })
                 if (verifyResult?.error) {
                     setStatus('error')
+                    console.log(verifyResult.error)
                     toast.error(verifyResult?.message)
                     return
                 }
